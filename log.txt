@@ -1,0 +1,42 @@
+2026-03-15 16:43:59 UTC
+Windows-10-10.0.19044-SP0
+Ren'Py 8.5.0.25111603
+
+Darkstar Hellhound
+2.0
+Built at 2026-02-26 02:02:25 UTC
+
+Early init took 721 ms
+Loading error handling took 966 ms
+Loading script took 9004 ms
+Loading save slot metadata took 1161 ms
+Loading persistent took 2 ms
+ - Init at renpy/common/00updater.rpy:23 took 391 ms.
+Set script version to: (8, 5, 0)
+ - Init at game/gui.rpy:11 took 601 ms.
+Running init code took 1503 ms
+Loading analysis data took 74 ms
+Analyze and compile ATL took 4 ms
+Reloading save slot metadata took 662 ms
+Dump and make backups took 0 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 107 ms
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 4 ms
+Init translation took 1 ms
+Cleaning stores took 1 ms
+Load screen analysis took 186 ms
+Analyze screens took 2 ms
+Save screen analysis took 1 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 1 ms
+Interface start took 1034 ms
+
+InInitializing gl2 renderer:prprimary display bounds: (0, 0, 1366, 768)swswap interval: 1 framesWiWindowed mode.VeVendor: 'Intel'
+Renderer: 'Intel(R) HD Graphics 520'
+Version: '4.6.0 - Build 31.0.101.2111'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1366, 'current_h': 768, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>ScScreen sizes: virtual=(1280, 720) physical=(1303, 745) drawable=(1303, 745)MaMaximum texture size: 4096x4096ScScreen sizes: virtual=(1280, 720) physical=(1303, 745) drawable=(1303, 745)MaMaximum texture size: 4096x4096
